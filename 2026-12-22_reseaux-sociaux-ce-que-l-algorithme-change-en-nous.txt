@@ -1,0 +1,7 @@
+Réseaux sociaux : ce que l'algorithme change en nous
+
+Votre fil d'actualité peut-il changer vos opinions ? À l'approche de la présidentielle française de 2027, la question devient pressante. En février 2026, la revue Nature a publié une expérience menée en 2023 auprès de près de cinq mille utilisateurs américains de X. Certains voyaient les messages par ordre chronologique. D'autres recevaient une sélection choisie par l'algorithme. Après sept semaines, activer cette sélection a déplacé certaines opinions vers des positions plus conservatrices. Pourquoi ? Le fil mettait davantage en avant des contenus militants et conservateurs. Les utilisateurs s'abonnaient alors à de nouveaux comptes, qu'ils gardaient ensuite. Couper l'algorithme ne suffisait donc pas à revenir en arrière. Mais attention : l'étude n'a pas mesuré de hausse significative de la polarisation. Et ses résultats ne valent pas forcément pour d'autres pays, périodes ou plateformes. Le rôle des réseaux dans nos divisions reste débattu. Une clé : demandez-vous qui choisit ce que vous voyez, et allez aussi chercher l'information vous-même.
+
+Sources :
+- Nature, étude de Gauthier, Hodler, Widmer, Zhuravskaya et al. sur l'algorithme de X, février 2026
+- CEPR VoxEU, présentation de l'étude par ses auteurs, 2026
