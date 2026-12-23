@@ -1,0 +1,9 @@
+Identité numérique : l'Europe face à son échéance
+
+Demain, 24 décembre 2026, chaque pays de l'Union européenne doit en principe proposer un portefeuille d'identité numérique. Il s'agit d'une application gratuite et facultative. Elle permettra de prouver qui l'on est et de présenter des justificatifs, y compris dans un autre pays européen. L'enjeu est la souveraineté numérique, c'est-à-dire la capacité de l'Europe à maîtriser ses outils essentiels. Pour cela, l'Union fixe des règles communes, et chaque État construit sa solution. Ce partage des tâches prend du temps. À la mi-septembre, selon Euronews, vingt-quatre pays sur vingt-sept s'apprêtaient à manquer la date. En France, l'arrivée est annoncée courant 2027. Pour les usagers, la promesse est de simplifier les démarches. Fin 2027, certaines entreprises et les très grandes plateformes devront accepter ce portefeuille. Reste un point de vigilance : la protection de la vie privée, dont certains détails techniques restent à préciser. Retenez ceci : en matière de souveraineté, voter une loi n'est qu'un début, il faut ensuite livrer l'outil et convaincre.
+
+Sources :
+- Règlement (UE) 2024/1183 sur l'identité numérique, avril 2024
+- Euronews, mi-septembre 2026, cité par Blog Nouvelles Technologies, décembre 2026
+- Le Monde Informatique, décembre 2026
+- France Jeunes, décembre 2026
